@@ -1,0 +1,18 @@
+{
+  "private": true,
+  "workspaces": [
+    "frontend_barang_sitaan_lelang",
+    "backend_barang_sitaan_lelang"
+  ],
+  "scripts": {
+    "frontend": "npm run dev --prefix frontend_barang_sitaan_lelang",
+    "backend": "npm run dev --prefix backend_barang_sitaan_lelang",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "install-all": "npm install && npm install --prefix frontend_barang_sitaan_lelang && npm install --prefix backend_barang_sitaan_lelang",
+    "build": "npm run build --prefix frontend_barang_sitaan_lelang"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0",
+    "cross-env": "^7.0.3"
+  }
+}

@@ -1,0 +1,42 @@
+import { Router } from 'express';
+import * as authRoutes from '../modules/auth/auth.routes.js';
+import * as barangRoutes from '../modules/barang/barang.routes.js';
+import * as bidRoutes from '../modules/bid/bid.routes.js';
+import * as dashboardRoutes from '../modules/dashboard/dashboard.routes.js';
+import * as dokumenRoutes from '../modules/dokumen_barang/dokumen.routes.js';
+import * as fotoRoutes from '../modules/foto_barang/foto.routes.js';
+import * as gudangRoutes from '../modules/gudang/gudang.routes.js';
+import * as kategoriRoutes from '../modules/kategori/kategori.routes.js';
+import * as laporanRoutes from '../modules/laporan/laporan.routes.js';
+import * as lelangRoutes from '../modules/lelang/lelang.routes.js';
+import * as notifikasiRoutes from '../modules/notifikasi/notifikasi.routes.js';
+import * as pembayaranRoutes from '../modules/pembayaran/pembayaran.routes.js';
+import * as pengambilanRoutes from '../modules/pengambilan/pengambilan.routes.js';
+import * as penilaianRoutes from '../modules/penilaian_barang/penilaian.routes.js';
+import * as pesertaRoutes from '../modules/peserta/peserta.routes.js';
+import * as settingsRoutes from '../modules/settings/settings.routes.js';
+import * as usersRoutes from '../modules/users/users.routes.js';
+import * as verifikasiRoutes from '../modules/verifikasi_barang/verifikasi.routes.js';
+
+const router = Router();
+
+if (authRoutes.default) router.use('/auth', authRoutes.default);
+if (barangRoutes.default) router.use('/barang', barangRoutes.default);
+if (bidRoutes.default) router.use('/bid', bidRoutes.default);
+if (dashboardRoutes.default) router.use('/dashboard', dashboardRoutes.default);
+if (dokumenRoutes.default) router.use('/dokumen', dokumenRoutes.default);
+if (fotoRoutes.default) router.use('/foto', fotoRoutes.default);
+if (gudangRoutes.default) router.use('/gudang', gudangRoutes.default);
+if (kategoriRoutes.default) router.use('/kategori', kategoriRoutes.default);
+if (laporanRoutes.default) router.use('/laporan', laporanRoutes.default);
+if (lelangRoutes.default) router.use('/lelang', lelangRoutes.default);
+if (notifikasiRoutes.default) router.use('/notifikasi', notifikasiRoutes.default);
+if (pembayaranRoutes.default) router.use('/pembayaran', pembayaranRoutes.default);
+if (pengambilanRoutes.default) router.use('/pengambilan', pengambilanRoutes.default);
+if (penilaianRoutes.default) router.use('/penilaian', penilaianRoutes.default);
+if (pesertaRoutes.default) router.use('/peserta', pesertaRoutes.default);
+if (settingsRoutes.default) router.use('/settings', settingsRoutes.default);
+if (usersRoutes.default) router.use('/users', usersRoutes.default);
+if (verifikasiRoutes.default) router.use('/verifikasi', verifikasiRoutes.default);
+
+export default router;
